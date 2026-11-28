@@ -530,7 +530,7 @@ a {
 .art-small {
     position: absolute;
     left: -20px;
-    top: 25px;
+    top: 30px;
     color: #c8a361;
     font-size: 35px
 }
@@ -542,7 +542,7 @@ a {
     font-family: "Playfair Display";
     font-size: clamp(32px, 4vw, 44px);
     line-height: 1.2;
-    color: #173e31;
+    color: #5c4b2b;
     margin: 15px 0 20px
 }
 
