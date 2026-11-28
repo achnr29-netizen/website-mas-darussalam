@@ -4,7 +4,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 124px
+    scroll-padding-top: 90px
 }
 
 body {
@@ -16,8 +16,10 @@ body {
 }
 
 img {
+    display: block;
     width: 100%;
     height: 100%;
+    object-fit: cover
 }
 
 a {
@@ -87,6 +89,14 @@ a {
     letter-spacing: .16em;
     color: #82948a;
     margin-top: 4px
+}
+
+.brand-logo {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    object-position: left center;
+    flex: 0 0 48px
 }
 
 .brand-mark {
@@ -1063,6 +1073,12 @@ footer {
 
     .brand small {
         font-size: 8px
+    }
+
+    .brand-logo {
+        width: 42px;
+        height: 42px;
+        flex-basis: 42px
     }
 
     .brand-mark {
