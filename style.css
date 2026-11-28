@@ -73,16 +73,17 @@ a {
     display: flex;
     align-items: center;
     gap: 12px;
-    color: #104d3d
+    color: #104f3f
 }
 
-.brand strong {
-    display: block;
-    font-size: 15px;
-    letter-spacing: .1em;
-    line-height: 1.3
-}
 
+.brand-text strong {
+    font-family: 'kufam', sans-serif;
+    font-weight: 800;
+    direction: rtl;
+    font-size: 30px;
+    color:#104f3f
+}
 .brand small {
     display: block;
     font-size: 9px;
