@@ -542,7 +542,7 @@ a {
     font-family: "Playfair Display";
     font-size: clamp(32px, 4vw, 44px);
     line-height: 1.2;
-    color: #5c4b2b;
+    color: #000000;
     margin: 15px 0 20px
 }
 
@@ -649,7 +649,7 @@ a {
     position: absolute;
     bottom: 0;
     left: 30px;
-    width: 45px;
+    width: 100px;
     height: 3px;
     background: #c5a15e
 }
